@@ -60,6 +60,7 @@
   var ready = false, pending = -1;
   var voices = [];
   var drone = null, droneGain = null;
+  var padWanted = false;
   var raw = {};           // fetched bytes, before decode
   var fetching = false, decoding = false;
 
@@ -128,6 +129,7 @@
         if (++done === keys.length) {
           ready = true;
           if (pending > -1) { var i = pending; pending = -1; noteOn(i); }
+          if (padWanted && padBtn) { padWanted = false; togglePad(); }
         }
       });
     });
@@ -201,7 +203,7 @@
       }
       return;
     }
-    if (!buffers.drone) return;
+    if (!buffers.drone) { padWanted = true; decodeAll(); return; }
     if (!drone) {
       drone = ctx.createBufferSource();
       drone.buffer = buffers.drone;

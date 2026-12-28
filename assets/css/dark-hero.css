@@ -41,13 +41,22 @@ html:not(.dh-motion) .dh{height:100svh}
   will-change:transform;
 }
 
+/* Wide stages: a 2:3 portrait cannot cover a 1440-wide stage without
+   throwing away most of the figure, so the photograph is contained and
+   sits whole on the dark ground. Portrait screens keep the full-bleed crop. */
+@media (min-aspect-ratio: 1/1){
+  .dh-img{background-size:contain;background-position:center center}
+}
+
 .dh-wash{position:absolute;inset:0;mix-blend-mode:overlay;pointer-events:none;opacity:.3}
 .dh-wash-amber{background:var(--dh-amber);opacity:.3}
 .dh-wash-teal{background:var(--dh-teal);opacity:.26}
 
 .dh-veil{
   position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(ellipse at 50% 42%,rgba(10,12,14,0) 24%,rgba(10,12,14,.55) 66%,rgba(10,12,14,.93) 100%);
+  background:
+    linear-gradient(to top,rgba(10,12,14,.88) 0%,rgba(10,12,14,.6) 15%,rgba(10,12,14,0) 46%),
+    radial-gradient(ellipse at 50% 42%,rgba(10,12,14,0) 24%,rgba(10,12,14,.55) 66%,rgba(10,12,14,.93) 100%);
 }
 
 .dh-panel{
