@@ -85,7 +85,5 @@
   .kx-panel{padding:14px 14px 12px}
 }
 
-@media (prefers-reduced-motion:reduce){
-  .kx-pad,.kx-pad::after,.kx-btn{transition:none}
-  .kx-btn.on .kx-dot{animation:none}
-}
+html.no-motion .kx-pad,html.no-motion .kx-pad::after,html.no-motion .kx-btn{transition:none}
+html.no-motion .kx-btn.on .kx-dot{animation:none}

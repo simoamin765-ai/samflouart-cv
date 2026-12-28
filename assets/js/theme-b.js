@@ -5,7 +5,7 @@
   'use strict';
   const root = document.documentElement;
   const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const RM = () => reduceMQ.matches || root.classList.contains('no-motion');
+  const RM = () => root.classList.contains('no-motion');
   const coarse = window.matchMedia('(hover: none)').matches;
 
   /* ---------------- cursor spotlight ---------------- */

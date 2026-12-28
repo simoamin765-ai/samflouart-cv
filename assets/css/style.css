@@ -4,7 +4,6 @@
    ========================================================= */
 
 @font-face{font-family:"Instrument Serif";src:url("../fonts/instrument-serif.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url("../fonts/instrument-serif-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 
 :root{
@@ -427,9 +426,10 @@ html.no-motion .hero-title .l1 span,html.no-motion .hero-title .l2 span{transfor
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .reveal{opacity:1!important;transform:none!important}
 }
+html.no-motion{scroll-behavior:auto}
+html.no-motion *,html.no-motion *::before,html.no-motion *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+html.no-motion .reveal{opacity:1!important;transform:none!important}
 
 /* ---------- responsive ---------- */
 @media (min-width:600px){

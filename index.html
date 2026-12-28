@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="assets/css/keys.css">
 <script>document.documentElement.classList.add('js');
 if (location.search.indexOf('snap') > -1) document.documentElement.classList.add('no-motion');</script>
-<script>try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("dh-motion")}}catch(e){}</script>
+<script>try{if(!document.documentElement.classList.contains("no-motion"))document.documentElement.classList.add("dh-motion")}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to work</a>

@@ -3,7 +3,7 @@
   'use strict';
   const root = document.documentElement;
   const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const noMotion = root.classList.contains('no-motion') || reduceMQ.matches;
+  const noMotion = root.classList.contains('no-motion');
   const M = window.Motion || null;
   const A = window.anime || null;
   const conn = navigator.connection || {};
