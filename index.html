@@ -2,378 +2,558 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Samflou — Music Producer &amp; Visual Artist</title>
-<meta name="description" content="Samflou, music producer and visual artist in Meknès. 19 works, 11 beats, music covers, packaging and digital art.">
-<meta name="theme-color" content="#0A0C0E">
-<meta property="og:title" content="Samflou — Music Producer &amp; Visual Artist">
-<meta property="og:description" content="19 works, 11 beats. Music covers, packaging and digital art from Meknès.">
-<meta property="og:image" content="assets/brand/og.jpg">
+<meta name="description" content="Samflou — music producer and audiovisual student. Beats, album covers, packaging and digital art.">
+<meta name="author" content="Samflou">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://samflouart.cv/">
 <meta property="og:type" content="website">
-<link rel="icon" href="assets/brand/icon-512.png">
+<meta property="og:url" content="https://samflouart.cv/">
+<meta property="og:title" content="Samflou — Music Producer &amp; Visual Artist">
+<meta property="og:description" content="Beats, album covers, packaging and digital art. Every project is a signal.">
+<meta property="og:image" content="https://samflouart.cv/assets/brand/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/icon-512.png" sizes="512x512">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script>
-  try {
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.documentElement.classList.add('js-motion');
-    }
-  } catch (err) {}
-</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/dark-hero.css">
+<link rel="stylesheet" href="assets/css/keys.css">
+<script>document.documentElement.classList.add('js');
+if (location.search.indexOf('snap') > -1) document.documentElement.classList.add('no-motion');</script>
+<script>try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("dh-motion")}}catch(e){}</script>
 </head>
 <body>
+<a class="skip" href="#work">Skip to work</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
 
-<header class="nav">
-  <a class="brand" href="#top">Samflou<span class="brand-dot">.</span></a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#beats">Beats</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-    <a class="btn" href="#contact">Start a project</a>
-  </nav>
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Samflou — home">
+      <img src="assets/brand/signature-white.png" alt="Samflou" width="595" height="341">
+    </a>
+    <nav class="nav-links" aria-label="Sections"><a href="#work">Work</a><a href="#beats">Beats</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#contact">Start a project</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+  </div>
 </header>
 
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work">Work</a><a href="#beats">Beats</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <div class="mm-meta">Samflou — music producer</div>
+</div>
+
 <main id="top">
+  <section class="dh" id="hero" aria-label="Samflou">
+    <div class="dh-stage">
+      <div class="dh-img" role="img" aria-label="Samflou in a silver jacket, seated in a dark studio"></div>
+      <div class="dh-wash dh-wash-amber" aria-hidden="true"></div>
+      <div class="dh-wash dh-wash-teal" aria-hidden="true"></div>
+      <div class="dh-veil" aria-hidden="true"></div>
 
-  <section class="hero" aria-label="Samflou">
-    <div class="stage">
-      <div class="hero-img" role="img" aria-label="Samflou in a silver jacket, seated in a dark studio"></div>
-      <div class="wash wash-amber" aria-hidden="true"></div>
-      <div class="wash wash-teal" aria-hidden="true"></div>
-      <div class="veil" aria-hidden="true"></div>
+      <div class="dh-panel dh-panel-l" aria-hidden="true"></div>
+      <div class="dh-panel dh-panel-r" aria-hidden="true"></div>
 
-      <div class="panel panel-l" aria-hidden="true"></div>
-      <div class="panel panel-r" aria-hidden="true"></div>
-
-      <div class="dots" aria-hidden="true">
-        <span class="dot dot-a"></span>
-        <span class="dot dot-b"></span>
+      <div class="dh-dots" aria-hidden="true">
+        <span class="dh-dot dh-dot-a"></span>
+        <span class="dh-dot dh-dot-b"></span>
       </div>
 
-      <h1 class="hero-title"><span class="half a">Sam</span><span class="half b">flou</span></h1>
+      <h1 class="dh-title"><span class="dh-half dh-a">Sam</span><span class="dh-half dh-b">flou</span></h1>
 
-      <p class="hero-meta tl">Music producer · Audiovisual student</p>
-      <p class="hero-meta tr">Meknès · Maroc</p>
-      <p class="hero-meta bl">19 works · 11 beats</p>
-      <p class="hero-meta br">Portfolio</p>
+      <p class="dh-meta dh-tl">Music producer · Audiovisual student</p>
+      <p class="dh-meta dh-tr">Meknès · Maroc</p>
+      <p class="dh-meta dh-bl">19 works · 11 beats</p>
+      <p class="dh-meta dh-br">Portfolio</p>
 
-      <div class="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
-    </div>
-  </section>
+      <div class="dh-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
 
-  <section class="statement-sec">
-    <p class="eyebrow">01 — Statement</p>
-    <p class="statement">The city sleeps. <em>I create.</em></p>
-    <p class="lede statement-sub">Rising from the dark to craft beats that shake the streets and visuals that light up the night. Every project is a signal.</p>
-    <div class="orbit" aria-hidden="true">
-      <img src="assets/img/portrait-plate.webp" alt="" loading="lazy" decoding="async">
-    </div>
-    <span class="numeral" aria-hidden="true">01</span>
-  </section>
-
-  <section class="works-sec" id="work">
-    <div class="sec-head reveal">
-      <p class="eyebrow">02 — Work</p>
-      <h2>Selected works.</h2>
-      <div class="filters" role="group" aria-label="Filter works">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" data-filter="music" aria-pressed="false">Music covers</button>
-        <button class="chip" type="button" data-filter="packaging" aria-pressed="false">Packaging</button>
-        <button class="chip" type="button" data-filter="art" aria-pressed="false">Digital art</button>
-      </div>
-    </div>
-    <div class="works">
-      <figure class="work" data-cat="music">
-        <div class="work-img"><img src="assets/img/01-shaitan-album-cover.webp" alt="SHAITAN — Album Cover" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">SHAITAN — Album Cover</span>
-          <span class="wcat">Music / Alternative</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="music">
-        <div class="work-img"><img src="assets/img/02-suger-not-super.webp" alt="Suger Not Super" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Suger Not Super</span>
-          <span class="wcat">Music / Hip-Hop</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="music">
-        <div class="work-img"><img src="assets/img/03-puppet-strings.webp" alt="Puppet Strings" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Puppet Strings</span>
-          <span class="wcat">Music / Dark Art</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/04-biomek-cleansing-gel.webp" alt="BIOMEK Cleansing Gel" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">BIOMEK Cleansing Gel</span>
-          <span class="wcat">Cosmetics / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/05-biomek-scrub-collection.webp" alt="BIOMEK Scrub Collection" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">BIOMEK Scrub Collection</span>
-          <span class="wcat">Cosmetics / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/06-biomek-shower-gel-line.webp" alt="BIOMEK Shower Gel Line" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">BIOMEK Shower Gel Line</span>
-          <span class="wcat">Cosmetics / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/07-atlas-honey-night-time.webp" alt="Atlas Honey — Night Time" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Atlas Honey — Night Time</span>
-          <span class="wcat">Wellness / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/08-atlas-honey-lung-support.webp" alt="Atlas Honey — Lung Support" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Atlas Honey — Lung Support</span>
-          <span class="wcat">Wellness / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/09-atlas-honey-male-vitality.webp" alt="Atlas Honey — Male Vitality" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Atlas Honey — Male Vitality</span>
-          <span class="wcat">Wellness / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/10-atlas-honey-joint-care.webp" alt="Atlas Honey — Joint Care" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Atlas Honey — Joint Care</span>
-          <span class="wcat">Wellness / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="packaging">
-        <div class="work-img"><img src="assets/img/11-atlas-honey-gut-support.webp" alt="Atlas Honey — Gut Support" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Atlas Honey — Gut Support</span>
-          <span class="wcat">Wellness / Product Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/12-mech-lizard.webp" alt="Mech Lizard" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Mech Lizard</span>
-          <span class="wcat">Digital Art / Character Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/13-chill-mode.webp" alt="Chill Mode" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Chill Mode</span>
-          <span class="wcat">Digital Art / Character Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/14-golden-strike.webp" alt="Golden Strike" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Golden Strike</span>
-          <span class="wcat">Digital Art / Concept Art</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/15-earth-guardian.webp" alt="Earth Guardian" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Earth Guardian</span>
-          <span class="wcat">Digital Art / Creature Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/16-leaf-scholar.webp" alt="Leaf Scholar" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Leaf Scholar</span>
-          <span class="wcat">Digital Art / Character Design</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/17-drowning-agony.webp" alt="Drowning Agony" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Drowning Agony</span>
-          <span class="wcat">Digital Art / Dark Illustration</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/18-abyssal-queen.webp" alt="Abyssal Queen" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">Abyssal Queen</span>
-          <span class="wcat">Digital Art / Fantasy Illustration</span>
-        </figcaption>
-      </figure>
-      <figure class="work" data-cat="art">
-        <div class="work-img"><img src="assets/img/19-19th-birthday.webp" alt="19th Birthday" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <span class="wtitle">19th Birthday</span>
-          <span class="wcat">Digital Art / Character Illustration</span>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="about-sec" id="about">
-    <div class="about-grid">
-      <div class="reveal">
-        <p class="eyebrow">03 — About</p>
-        <h2>Behind the work.</h2>
-        <p class="lede">I'm a music producer and digital artist who puts love into every beat and every pixel. Whether I'm laying down melodies in the studio or crafting a psychedelic visual for an album cover, I approach everything with the same passion and dedication to detail.</p>
-        <p class="lede">My process blends soulful music production with classical composition techniques and modern digital tools (FL Studio, Photoshop, Procreate, Illustrator).</p>
-        <div class="stats">
-          <div><span class="snum">19</span><span class="slabel">Works</span></div>
-          <div><span class="snum">11</span><span class="slabel">Beats</span></div>
-          <div><span class="snum">5</span><span class="slabel">Tools</span></div>
+      <div class="dh-caption">
+        <p class="dh-statement">The city sleeps. <em>I create.</em></p>
+        <p class="dh-sub">Rising from the dark to craft beats that shake the streets and visuals that light up the night. Every project is a signal.</p>
+        <div class="dh-actions">
+          <a class="dh-btn dh-btn-solid" href="#beats">Hear the beats</a>
+          <a class="dh-btn dh-btn-ghost" href="#work">See the work</a>
         </div>
       </div>
-      <div class="reveal">
-        <p class="eyebrow">Tools &amp; skills</p>
-        <ul class="tools">
-        <li><span class="tmark">Ps</span><span class="tname">Photoshop</span><span class="tuse">Image Editing</span></li>
-        <li><span class="tmark">Ai</span><span class="tname">Illustrator</span><span class="tuse">Vector Design</span></li>
-        <li><span class="tmark">Id</span><span class="tname">InDesign</span><span class="tuse">Layout Design</span></li>
-        <li><span class="tmark">Fl</span><span class="tname">FL Studio</span><span class="tuse">Music Production</span></li>
-        <li><span class="tmark">S1</span><span class="tname">Studio One</span><span class="tuse">Music Production</span></li>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Beat Previews</span><span>Music Covers</span><span>Packaging</span><span>Digital Art</span><span>Brand Identity</span><span>Music Production</span><span>Beat Previews</span><span>Music Covers</span><span>Packaging</span><span>Digital Art</span><span>Brand Identity</span><span>Music Production</span></div></div>
+
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="portrait reveal" id="portraitCard">
+        <div class="portrait-tilt">
+          <div class="portrait-layer portrait-plate" aria-hidden="true">
+            <img src="assets/img/portrait-plate.webp" srcset="assets/img/portrait-plate-sm.webp 478w, assets/img/portrait-plate.webp 956w" sizes="(max-width:900px) 92vw, 440px" alt="" width="956" height="1434" loading="lazy" decoding="async">
+          </div>
+          <div class="portrait-layer portrait-subject">
+            <img src="assets/img/portrait-subject.webp" srcset="assets/img/portrait-subject-sm.webp 478w, assets/img/portrait-subject.webp 956w" sizes="(max-width:900px) 92vw, 440px" alt="Samflou" width="956" height="1434" loading="lazy" decoding="async">
+          </div>
+          <div class="portrait-sheen" aria-hidden="true"></div>
+        </div>
+        <span class="portrait-cap">Samflou</span>
+        <span class="portrait-hint" aria-hidden="true">Move to tilt</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow reveal">The artist</p>
+        <h2 class="h2 reveal" data-delay="1">The Artist<br><em>Behind the Work</em></h2>
+        <div class="about-text">
+          <p class="reveal" data-delay="2">I'm a music producer and digital artist who puts love into every beat and every pixel. Whether I'm laying down melodies in the studio or crafting a psychedelic visual for an album cover, I approach everything with the same passion and dedication to detail.</p>
+          <p class="reveal" data-delay="3">My process blends soulful music production with classical composition techniques and modern digital tools (FL Studio, Photoshop, Procreate, Illustrator).</p>
+        </div>
+        <ul class="chips reveal" data-delay="3">
+          <li>Music Production</li><li>Music Covers</li><li>Medical Stickers</li><li>Digital Art</li><li>Brand Identity</li>
         </ul>
+        <div class="stats reveal" data-delay="4">
+          <div class="stat"><b data-count="19">19</b><span>Works</span></div>
+          <div class="stat"><b data-count="11">11</b><span>Beats</span></div>
+          <div class="stat"><b data-count="5">5</b><span>Tools</span></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="beats-sec" id="beats">
-    <div class="sec-head reveal">
-      <p class="eyebrow">04 — Beats</p>
-      <h2>Drop the needle.</h2>
-      <p class="lede">Fifteen-second previews of original productions. Every beat produced by Samflou.</p>
+  <section class="section tools" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Tools &amp; skills</p>
+        <h2 class="h2 reveal" data-delay="1">What I work with</h2>
+        <p class="lede reveal" data-delay="2">The software I use daily to bring ideas to life — from design to music production.</p>
+      </div>
+      <div class="tools-grid">
+        <div class="tool reveal" data-delay="0"><span class="tool-badge">Ps</span><div><h3>Photoshop</h3><p>Image Editing</p></div></div>
+        <div class="tool reveal" data-delay="1"><span class="tool-badge">Ai</span><div><h3>Illustrator</h3><p>Vector Design</p></div></div>
+        <div class="tool reveal" data-delay="2"><span class="tool-badge">Id</span><div><h3>InDesign</h3><p>Layout Design</p></div></div>
+        <div class="tool reveal" data-delay="3"><span class="tool-badge">Fl</span><div><h3>FL Studio</h3><p>Music Production</p></div></div>
+        <div class="tool reveal" data-delay="4"><span class="tool-badge">S1</span><div><h3>Studio One</h3><p>Music Production</p></div></div>
+      </div>
     </div>
-    <ol class="beats">
-      <li class="beat">
-        <span class="bnum">01</span>
-        <button class="bplay" type="button" aria-label="Play Calma preview" data-src="assets/audio/calma.mp3"><span></span></button>
-        <span class="bname">Calma</span>
-        <span class="btag">Chill</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">02</span>
-        <button class="bplay" type="button" aria-label="Play Hope preview" data-src="assets/audio/hope.mp3"><span></span></button>
-        <span class="bname">Hope</span>
-        <span class="btag">Melodic</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">03</span>
-        <button class="bplay" type="button" aria-label="Play Moroccan preview" data-src="assets/audio/moroccan.mp3"><span></span></button>
-        <span class="bname">Moroccan</span>
-        <span class="btag">World</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">04</span>
-        <button class="bplay" type="button" aria-label="Play Seraq preview" data-src="assets/audio/seraq.mp3"><span></span></button>
-        <span class="bname">Seraq</span>
-        <span class="btag">Dark</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">05</span>
-        <button class="bplay" type="button" aria-label="Play Switch It preview" data-src="assets/audio/switch-it.mp3"><span></span></button>
-        <span class="bname">Switch It</span>
-        <span class="btag">Trap</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">06</span>
-        <button class="bplay" type="button" aria-label="Play 2 Gram preview" data-src="assets/audio/2-gram.mp3"><span></span></button>
-        <span class="bname">2 Gram</span>
-        <span class="btag">Hip-Hop</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">07</span>
-        <button class="bplay" type="button" aria-label="Play Amali preview" data-src="assets/audio/amali.mp3"><span></span></button>
-        <span class="bname">Amali</span>
-        <span class="btag">Soulful</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">08</span>
-        <button class="bplay" type="button" aria-label="Play Calling preview" data-src="assets/audio/calling.mp3"><span></span></button>
-        <span class="bname">Calling</span>
-        <span class="btag">Ambient</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">09</span>
-        <button class="bplay" type="button" aria-label="Play Maybe No preview" data-src="assets/audio/maybe-no.mp3"><span></span></button>
-        <span class="bname">Maybe No</span>
-        <span class="btag">R&amp;B</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">10</span>
-        <button class="bplay" type="button" aria-label="Play Peace preview" data-src="assets/audio/peace.mp3"><span></span></button>
-        <span class="bname">Peace</span>
-        <span class="btag">Lo-Fi</span>
-        <span class="blen">0:15</span>
-      </li>
-      <li class="beat">
-        <span class="bnum">11</span>
-        <button class="bplay" type="button" aria-label="Play Possible preview" data-src="assets/audio/possible.mp3"><span></span></button>
-        <span class="bname">Possible</span>
-        <span class="btag">Dreamy</span>
-        <span class="blen">0:15</span>
-      </li>
-    </ol>
-    <noscript><p class="fine">The preview buttons need JavaScript. The files sit in <code>assets/audio/</code>.</p></noscript>
-    <p class="fine">For full tracks, licensing or a custom beat, <a class="inline-link" href="#contact">get in touch</a>.</p>
   </section>
 
-  <section class="trusted-sec">
-    <p class="eyebrow">05 — Trusted by</p>
-    <h2 class="reveal">Brands &amp; platforms.</h2>
-    <ul class="trusted">
-        <li><span class="trname">Jumia</span></li>
-        <li><span class="trname">Alibaba</span></li>
-        <li><span class="trname">Biomek</span></li>
-        <li><span class="trname">Deezer</span></li>
-        <li><span class="trname">Spotify</span></li>
-        <li><span class="trname">Tidal</span></li>
-    </ul>
+  <section class="section works" id="work">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Portfolio</p>
+        <h2 class="h2 reveal" data-delay="1">Selected Works</h2>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter work">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="music" aria-pressed="false">Music Covers</button>
+        <button class="filter" data-filter="packaging" aria-pressed="false">Packaging</button>
+        <button class="filter" data-filter="art" aria-pressed="false">Digital Art</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <button class="work reveal" data-cat="music" data-i="0" data-title="SHAITAN - Album Cover" data-cat-label="Music / Alternative" data-desc="Dark, atmospheric album cover design blending surreal and occult aesthetics for an alternative music project." data-img="assets/img/01-shaitan-album-cover.webp" aria-label="Open SHAITAN - Album Cover">
+          <span class="work-img">
+            <img src="assets/img/01-shaitan-album-cover.webp" alt="SHAITAN - Album Cover" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">SHAITAN - Album Cover</span><span class="wc">Music / Alternative</span></span>
+        </button>
+        <button class="work reveal" data-cat="music" data-i="1" data-title="Suger Not Super - Album Cover" data-cat-label="Music / Hip-Hop" data-desc="Gritty, monochrome album cover with vintage tape-pasted photo and gothic typography. Designed for Samflou&#x27;s personal release." data-img="assets/img/02-suger-not-super.webp" aria-label="Open Suger Not Super">
+          <span class="work-img">
+            <img src="assets/img/02-suger-not-super.webp" alt="Suger Not Super - Album Cover" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Suger Not Super</span><span class="wc">Music / Hip-Hop</span></span>
+        </button>
+        <button class="work reveal" data-cat="music" data-i="2" data-title="Puppet Strings - Cover Art" data-cat-label="Music / Dark Art" data-desc="A haunting digital illustration of a puppet figure with a CRT TV head, trapped in strings — exploring themes of control and isolation." data-img="assets/img/03-puppet-strings.webp" aria-label="Open Puppet Strings">
+          <span class="work-img">
+            <img src="assets/img/03-puppet-strings.webp" alt="Puppet Strings - Cover Art" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Puppet Strings</span><span class="wc">Music / Dark Art</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="3" data-title="BIOMEK Cleansing Gel Collection" data-cat-label="Cosmetics / Product Design" data-desc="Luxury product design for BIOMEK&#x27;s Cleansing Gel line featuring Frankincense and Tea Tree variants. Complete with marble podium product photography, feature icons, and bilingual copy." data-img="assets/img/04-biomek-cleansing-gel.webp" aria-label="Open BIOMEK Cleansing Gel">
+          <span class="work-img">
+            <img src="assets/img/04-biomek-cleansing-gel.webp" alt="BIOMEK Cleansing Gel Collection" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">BIOMEK Cleansing Gel</span><span class="wc">Cosmetics / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="4" data-title="BIOMEK Face &amp; Body Scrub Collection" data-cat-label="Cosmetics / Product Design" data-desc="Premium packaging and product photography for BIOMEK&#x27;s energizing scrub line — featuring Nila with Butters, Coffee with Butters, and Aker Fassi variants. Exfoliates, smooths, and renews." data-img="assets/img/05-biomek-scrub-collection.webp" aria-label="Open BIOMEK Scrub Collection">
+          <span class="work-img">
+            <img src="assets/img/05-biomek-scrub-collection.webp" alt="BIOMEK Face &amp; Body Scrub Collection" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">BIOMEK Scrub Collection</span><span class="wc">Cosmetics / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="5" data-title="BIOMEK Luxury Shower Gel Collection" data-cat-label="Cosmetics / Product Design" data-desc="Luxury shower gel product design for BIOMEK&#x27;s body care line — Exotic Fruits, Oud, and Jasmine variants. Marble podium photography with bilingual branding and premium feel." data-img="assets/img/06-biomek-shower-gel-line.webp" aria-label="Open BIOMEK Shower Gel Line">
+          <span class="work-img">
+            <img src="assets/img/06-biomek-shower-gel-line.webp" alt="BIOMEK Luxury Shower Gel Collection" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">BIOMEK Shower Gel Line</span><span class="wc">Cosmetics / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="6" data-title="BIOMEK Atlas Honey - Night Time Support" data-cat-label="Wellness / Product Design" data-desc="Elegant product design for BIOMEK&#x27;s Atlas Honey Night Time Support — 100% pure honey enhanced with botanical extracts for relaxation and sleep. Features a calming purple label with lavender and chamomile illustrations." data-img="assets/img/07-atlas-honey-night-time.webp" aria-label="Open Atlas Honey - Night Time">
+          <span class="work-img">
+            <img src="assets/img/07-atlas-honey-night-time.webp" alt="BIOMEK Atlas Honey - Night Time Support" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Atlas Honey - Night Time</span><span class="wc">Wellness / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="7" data-title="BIOMEK Atlas Honey - Lung Support" data-cat-label="Wellness / Product Design" data-desc="Premium product design for BIOMEK&#x27;s Atlas Honey Lung Support — 100% pure honey for family respiratory health, enhanced with botanical extracts. Green label with gold cap and health-focused branding." data-img="assets/img/08-atlas-honey-lung-support.webp" aria-label="Open Atlas Honey - Lung Support">
+          <span class="work-img">
+            <img src="assets/img/08-atlas-honey-lung-support.webp" alt="BIOMEK Atlas Honey - Lung Support" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Atlas Honey - Lung Support</span><span class="wc">Wellness / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="8" data-title="BIOMEK Atlas Honey - Male Vitality" data-cat-label="Wellness / Product Design" data-desc="Bold product design for BIOMEK&#x27;s Atlas Honey Male Vitality line — 100% pure honey for men&#x27;s intimacy, enhanced with botanical extracts. Rich red label with gold cap and premium wellness branding." data-img="assets/img/09-atlas-honey-male-vitality.webp" aria-label="Open Atlas Honey - Male Vitality">
+          <span class="work-img">
+            <img src="assets/img/09-atlas-honey-male-vitality.webp" alt="BIOMEK Atlas Honey - Male Vitality" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Atlas Honey - Male Vitality</span><span class="wc">Wellness / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="9" data-title="BIOMEK Atlas Honey - Joint Care" data-cat-label="Wellness / Product Design" data-desc="Warm, health-focused product design for BIOMEK&#x27;s Atlas Honey Joint Care — 100% pure honey for family joint health, enhanced with botanical extracts. Orange-red label with copper cap for a distinctive shelf presence." data-img="assets/img/10-atlas-honey-joint-care.webp" aria-label="Open Atlas Honey - Joint Care">
+          <span class="work-img">
+            <img src="assets/img/10-atlas-honey-joint-care.webp" alt="BIOMEK Atlas Honey - Joint Care" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Atlas Honey - Joint Care</span><span class="wc">Wellness / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="packaging" data-i="10" data-title="BIOMEK Atlas Honey - Gut Support" data-cat-label="Wellness / Product Design" data-desc="Clean, botanical product design for BIOMEK&#x27;s Atlas Honey Gut Support — 100% pure honey for stomach health, enhanced with botanical extracts. Green label with gold cap and digestive wellness branding." data-img="assets/img/11-atlas-honey-gut-support.webp" aria-label="Open Atlas Honey - Gut Support">
+          <span class="work-img">
+            <img src="assets/img/11-atlas-honey-gut-support.webp" alt="BIOMEK Atlas Honey - Gut Support" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Atlas Honey - Gut Support</span><span class="wc">Wellness / Product Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="11" data-title="Mech Lizard" data-cat-label="Digital Art / Character Design" data-desc="A sleek white-and-blue robotic lizard character with a waving pose — clean linework and futuristic design. Original character illustration by Samflou." data-img="assets/img/12-mech-lizard.webp" aria-label="Open Mech Lizard">
+          <span class="work-img">
+            <img src="assets/img/12-mech-lizard.webp" alt="Mech Lizard" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Mech Lizard</span><span class="wc">Digital Art / Character Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="12" data-title="Chill Mode" data-cat-label="Digital Art / Character Design" data-desc="A robot character lounging on a red armchair — blending mech aesthetics with a laid-back personality. Full color illustration." data-img="assets/img/13-chill-mode.webp" aria-label="Open Chill Mode">
+          <span class="work-img">
+            <img src="assets/img/13-chill-mode.webp" alt="Chill Mode" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Chill Mode</span><span class="wc">Digital Art / Character Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="13" data-title="Golden Strike" data-cat-label="Digital Art / Concept Art" data-desc="Energetic yellow mech character in a dynamic action pose, with vibrant neon green accents and painterly speed lines." data-img="assets/img/14-golden-strike.webp" aria-label="Open Golden Strike">
+          <span class="work-img">
+            <img src="assets/img/14-golden-strike.webp" alt="Golden Strike" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Golden Strike</span><span class="wc">Digital Art / Concept Art</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="14" data-title="Earth Guardian" data-cat-label="Digital Art / Creature Design" data-desc="A massive armored beast with glowing amber eyes, standing on rocky terrain against dramatic light beams. Painted with bold, expressive brushstrokes." data-img="assets/img/15-earth-guardian.webp" aria-label="Open Earth Guardian">
+          <span class="work-img">
+            <img src="assets/img/15-earth-guardian.webp" alt="Earth Guardian" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Earth Guardian</span><span class="wc">Digital Art / Creature Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="15" data-title="Leaf Scholar" data-cat-label="Digital Art / Character Design" data-desc="A whimsical plant fairy wearing round glasses and a brown vest, with translucent leaf wings — a charming blend of nature and personality." data-img="assets/img/16-leaf-scholar.webp" aria-label="Open Leaf Scholar">
+          <span class="work-img">
+            <img src="assets/img/16-leaf-scholar.webp" alt="Leaf Scholar" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Leaf Scholar</span><span class="wc">Digital Art / Character Design</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="16" data-title="Drowning Agony" data-cat-label="Digital Art / Dark Illustration" data-desc="A visceral horror illustration of a cracked, bleeding figure sinking into purple ripples — exploring themes of inner pain and surreal terror." data-img="assets/img/17-drowning-agony.webp" aria-label="Open Drowning Agony">
+          <span class="work-img">
+            <img src="assets/img/17-drowning-agony.webp" alt="Drowning Agony" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Drowning Agony</span><span class="wc">Digital Art / Dark Illustration</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="17" data-title="Abyssal Queen" data-cat-label="Digital Art / Fantasy Illustration" data-desc="An ethereal underwater warrior rising from a giant seashell, wielding a glowing trident — with jellyfish-like features and flowing teal tones." data-img="assets/img/18-abyssal-queen.webp" aria-label="Open Abyssal Queen">
+          <span class="work-img">
+            <img src="assets/img/18-abyssal-queen.webp" alt="Abyssal Queen" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">Abyssal Queen</span><span class="wc">Digital Art / Fantasy Illustration</span></span>
+        </button>
+        <button class="work reveal" data-cat="art" data-i="18" data-title="19th Birthday" data-cat-label="Digital Art / Character Illustration" data-desc="A melancholic rag doll character with button-like glasses sitting alone at a birthday table — a bittersweet celebration moment." data-img="assets/img/19-19th-birthday.webp" aria-label="Open 19th Birthday">
+          <span class="work-img">
+            <img src="assets/img/19-19th-birthday.webp" alt="19th Birthday" loading="lazy" decoding="async">
+            <span class="plus" aria-hidden="true"></span>
+          </span>
+          <span class="work-meta"><span class="wt">19th Birthday</span><span class="wc">Digital Art / Character Illustration</span></span>
+        </button>
+      </div>
+    </div>
   </section>
 
-  <section class="close" id="contact">
-    <p class="eyebrow">06 — Contact</p>
-    <h2 class="reveal">Let's create something timeless.</h2>
-    <p class="fine reveal">Currently accepting new commissions and freelance offers.</p>
-    <div class="actions reveal">
-      <a class="btn btn-ghost" href="https://t.me/samflou7" target="_blank" rel="noopener">Telegram&nbsp;↗</a>
-      <a class="btn btn-ghost" href="https://instagram.com/samflou7" target="_blank" rel="noopener">Instagram&nbsp;↗</a>
-      <a class="btn btn-solid" href="mailto:talkto@samflou.my.id">Email me</a>
+  <section class="section beats" id="beats">
+    <div class="loop-media" aria-hidden="true">
+      <video class="loop-video" id="loopVideo" muted loop playsinline preload="none" poster="assets/video/loop-poster.webp">
+        <source src="assets/video/loop.mp4" type="video/mp4">
+      </video>
     </div>
-
-    <div class="sig-wrap"><img class="sig" src="assets/brand/signature-white.png" alt="Samflou signature" loading="lazy"></div>
-
-    <div class="foot">
-      <span>© 2026 Samflou</span>
-      <span class="spacer"></span>
-      <a href="mailto:talkto@samflou.my.id">talkto@samflou.my.id</a>
-      <a href="https://t.me/samflou7" target="_blank" rel="noopener">@samflou7</a>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Sound</p>
+        <h2 class="h2 reveal" data-delay="1">Beat Previews</h2>
+        <p class="lede reveal" data-delay="2">Drop the needle — 15-second previews of original productions.</p>
+      </div>
+      <div class="bass-rule" aria-hidden="true"><i></i></div>
+      <div class="player-note reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v10m0 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/><path d="M12 3c3 0 5 1.5 5 4"/></svg>
+        All beats produced by Samflou
+      </div>
+      <ul class="beat-list" id="beatList">
+        <li class="beat reveal" data-src="assets/audio/calma.mp3" data-title="Calma">
+          <span class="beat-idx">01</span>
+          <button class="beat-play" aria-label="Play Calma">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Calma<span class="beat-tag">Chill</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/hope.mp3" data-title="Hope">
+          <span class="beat-idx">02</span>
+          <button class="beat-play" aria-label="Play Hope">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Hope<span class="beat-tag">Melodic</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/moroccan.mp3" data-title="Moroccan">
+          <span class="beat-idx">03</span>
+          <button class="beat-play" aria-label="Play Moroccan">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Moroccan<span class="beat-tag">World</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/seraq.mp3" data-title="Seraq">
+          <span class="beat-idx">04</span>
+          <button class="beat-play" aria-label="Play Seraq">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Seraq<span class="beat-tag">Dark</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/switch-it.mp3" data-title="Switch It">
+          <span class="beat-idx">05</span>
+          <button class="beat-play" aria-label="Play Switch It">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Switch It<span class="beat-tag">Trap</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/2-gram.mp3" data-title="2 Gram">
+          <span class="beat-idx">06</span>
+          <button class="beat-play" aria-label="Play 2 Gram">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">2 Gram<span class="beat-tag">Hip-Hop</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/amali.mp3" data-title="Amali">
+          <span class="beat-idx">07</span>
+          <button class="beat-play" aria-label="Play Amali">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Amali<span class="beat-tag">Soulful</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/calling.mp3" data-title="Calling">
+          <span class="beat-idx">08</span>
+          <button class="beat-play" aria-label="Play Calling">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Calling<span class="beat-tag">Ambient</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/maybe-no.mp3" data-title="Maybe No">
+          <span class="beat-idx">09</span>
+          <button class="beat-play" aria-label="Play Maybe No">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Maybe No<span class="beat-tag">R&amp;B</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/peace.mp3" data-title="Peace">
+          <span class="beat-idx">10</span>
+          <button class="beat-play" aria-label="Play Peace">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Peace<span class="beat-tag">Lo-Fi</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+        <li class="beat reveal" data-src="assets/audio/possible.mp3" data-title="Possible">
+          <span class="beat-idx">11</span>
+          <button class="beat-play" aria-label="Play Possible">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          </button>
+          <div class="beat-body">
+            <div class="beat-title">Possible<span class="beat-tag">Dreamy</span></div>
+            <div class="beat-bar" aria-hidden="true"><i></i></div>
+          </div>
+          <span class="beat-time">0:15</span>
+        </li>
+      </ul>
+      <p class="beats-foot reveal">Every preview is fifteen seconds. For full tracks, licensing or a custom beat, <a href="#contact">get in touch</a>.</p>
     </div>
-
-    <div class="crop" aria-hidden="true"><span class="bigword">Samflou</span></div>
   </section>
 
+  <section class="section keys" id="keys">
+    <div class="container">
+      <div class="kx-grid">
+      <div class="section-head">
+        <p class="eyebrow reveal">Play</p>
+        <h2 class="h2 reveal" data-delay="1">Twelve Keys<br><em>One Sound</em></h2>
+        <p class="lede reveal" data-delay="2">Every key is a note cut from &ldquo;Seraq&rdquo;, pitched into a scale. Play them, hold them, record a line and hear it back.</p>
+        <p class="kx-hint reveal" data-delay="3" id="kxHint">Tap a key, hold it to let it ring. On a laptop the rows are <b>Z X C V</b>, <b>A S D F</b> and <b>Q W E R</b>.</p>
+      </div>
+      <div class="kx-panel reveal" data-delay="1">
+        <div class="kx-pads" id="kxPads" role="group" aria-label="Playable keys"></div>
+        <div class="kx-bar">
+          <button class="kx-btn" id="kxRec" type="button" aria-label="Record"><span class="kx-dot"></span><span id="kxRecLbl">Rec</span></button>
+          <button class="kx-btn" id="kxPlay" type="button" aria-label="Play recording" disabled>Play</button>
+          <button class="kx-btn" id="kxPad" type="button" aria-pressed="false" aria-label="Toggle drone pad">Pad</button>
+          <span class="kx-time" id="kxTime">0:00</span>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section trusted" id="trusted">
+    <div class="container">
+      <div class="trusted-head reveal">
+        <p class="eyebrow">Trusted By</p>
+        <p class="trusted-sub">Brands &amp; platforms I've worked with</p>
+      </div>
+      <ul class="trusted-row reveal" data-delay="1" aria-label="Brands and platforms">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L20 7H6"/><circle cx="9.5" cy="19" r="1.2"/><circle cx="17" cy="19" r="1.2"/></svg><span>Jumia</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.3 3.6 8.5S14.4 18.1 12 20.5c-2.4-2.4-3.6-5.3-3.6-8.5S9.6 5.9 12 3.5Z"/></svg><span>Alibaba</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 4c0 9-5.6 14-12 14H5c0-8 5.4-13 13-13h2Z"/><path d="M5 20c1.5-4 4-7 8-9"/></svg><span>Biomek</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 15h2.6v5H4zM9.2 10h2.6v10H9.2zM14.4 6h2.6v14h-2.6zM19.6 12h2.6v8h-2.6z" fill="currentColor" stroke="none"/></svg><span>Deezer</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M7.6 9.2c2.9-.9 6-.6 8.7.9M8.2 12.2c2.4-.7 5-.4 7.2.8M8.8 15.1c1.9-.5 3.9-.3 5.6.6"/></svg><span>Spotify</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18.5V6.2l9-2v12.1"/><circle cx="6.6" cy="18.8" r="2.4"/><circle cx="15.6" cy="16.6" r="2.4"/></svg><span>Tidal</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="contact-media" aria-hidden="true">
+      <video class="contact-video" id="contactVideo" muted loop playsinline preload="none"
+             poster="assets/video/contact-poster.webp" data-src="assets/video/contact.mp4"></video>
+    </div>
+    <div class="contact-glow" aria-hidden="true"></div>
+    <div class="container contact-inner">
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="h2 reveal" data-delay="1">Let's Create<br><em>Something Timeless.</em></h2>
+      <p class="lede reveal" data-delay="2">Ready for your next project? I'm currently accepting new commissions and freelance offers.</p>
+      <div class="contact-actions reveal" data-delay="3">
+        <a class="btn btn-primary" href="https://t.me/samflou7" target="_blank" rel="noopener">Start a Project</a>
+        <a class="btn btn-ghost" href="mailto:talkto@samflou.my.id">Email me</a>
+      </div>
+      <div class="contact-links reveal" data-delay="4">
+        <a class="contact-link" href="https://t.me/samflou7" target="_blank" rel="noopener">
+          <span><span class="cl-label">Telegram</span><span class="cl-value">@samflou7</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+        <a class="contact-link" href="https://www.instagram.com/samflou7/" target="_blank" rel="noopener">
+          <span><span class="cl-label">Instagram</span><span class="cl-value">@samflou7</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+        <a class="contact-link" href="mailto:talkto@samflou.my.id">
+          <span><span class="cl-label">Email</span><span class="cl-value">talkto@samflou.my.id</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<script src="app.js"></script>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <img class="footer-sig" src="assets/brand/signature-white.png" alt="Samflou" width="595" height="341" loading="lazy">
+      <nav class="footer-nav" aria-label="Footer"><a href="#work">Work</a><a href="#beats">Beats</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Samflou. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Work viewer">
+  <div class="lb-bar">
+    <span class="lb-count" id="lbCount"></span>
+    <button class="lb-close" id="lbClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="lb-stage"><img id="lbImg" alt=""></div>
+  <div class="lb-info">
+    <div>
+      <h3 id="lbTitle"></h3>
+      <div class="lb-cat" id="lbCat"></div>
+      <p class="lb-desc" id="lbDesc"></p>
+    </div>
+    <div class="lb-nav">
+      <button class="lb-arrow" id="lbPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="lb-arrow" id="lbNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<audio id="player" preload="none"></audio>
+<script src="assets/js/motion.js" defer></script>
+<script src="assets/js/anime.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/keys.js" defer></script>
+<script src="assets/js/theme-b.js" defer></script>
+<script src="assets/js/dark-hero.js"></script>
 </body>
 </html>
