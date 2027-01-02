@@ -52,6 +52,7 @@ if (location.search.indexOf('snap') > -1) document.documentElement.classList.add
 <main id="top">
   <section class="dh" id="hero" aria-label="Samflou">
     <div class="dh-stage">
+      <div class="dh-stars" aria-hidden="true"></div>
       <div class="dh-img" role="img" aria-label="Samflou in a silver jacket, seated in a dark studio"></div>
       <div class="dh-wash dh-wash-amber" aria-hidden="true"></div>
       <div class="dh-wash dh-wash-teal" aria-hidden="true"></div>
@@ -129,11 +130,11 @@ if (location.search.indexOf('snap') > -1) document.documentElement.classList.add
         <p class="lede reveal" data-delay="2">The software I use daily to bring ideas to life — from design to music production.</p>
       </div>
       <div class="tools-grid">
-        <div class="tool reveal" data-delay="0"><span class="tool-badge">Ps</span><div><h3>Photoshop</h3><p>Image Editing</p></div></div>
-        <div class="tool reveal" data-delay="1"><span class="tool-badge">Ai</span><div><h3>Illustrator</h3><p>Vector Design</p></div></div>
-        <div class="tool reveal" data-delay="2"><span class="tool-badge">Id</span><div><h3>InDesign</h3><p>Layout Design</p></div></div>
-        <div class="tool reveal" data-delay="3"><span class="tool-badge">Fl</span><div><h3>FL Studio</h3><p>Music Production</p></div></div>
-        <div class="tool reveal" data-delay="4"><span class="tool-badge">S1</span><div><h3>Studio One</h3><p>Music Production</p></div></div>
+        <div class="tool reveal" data-delay="0"><img class="tool-badge tool-logo" src="assets/brand/tools/photoshop.svg" alt="" width="46" height="46" decoding="async" loading="lazy"><div><h3>Photoshop</h3><p>Image Editing</p></div></div>
+        <div class="tool reveal" data-delay="1"><img class="tool-badge tool-logo" src="assets/brand/tools/illustrator.svg" alt="" width="46" height="46" decoding="async" loading="lazy"><div><h3>Illustrator</h3><p>Vector Design</p></div></div>
+        <div class="tool reveal" data-delay="2"><img class="tool-badge tool-logo" src="assets/brand/tools/indesign.svg" alt="" width="46" height="46" decoding="async" loading="lazy"><div><h3>InDesign</h3><p>Layout Design</p></div></div>
+        <div class="tool reveal" data-delay="3"><img class="tool-badge tool-logo" src="assets/brand/tools/fl-studio.png" alt="" width="46" height="46" decoding="async" loading="lazy"><div><h3>FL Studio</h3><p>Music Production</p></div></div>
+        <div class="tool reveal" data-delay="4"><img class="tool-badge tool-logo" src="assets/brand/tools/studio-one.svg" alt="" width="46" height="46" decoding="async" loading="lazy"><div><h3>Studio One</h3><p>Music Production</p></div></div>
       </div>
     </div>
   </section>
@@ -550,10 +551,10 @@ if (location.search.indexOf('snap') > -1) document.documentElement.classList.add
 
 <audio id="player" preload="none"></audio>
 <script src="assets/js/motion.js" defer></script>
-<script src="assets/js/anime.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/keys.js" defer></script>
 <script src="assets/js/theme-b.js" defer></script>
+<script src="assets/js/stars.js" defer></script>
 <script src="assets/js/dark-hero.js"></script>
 </body>
 </html>

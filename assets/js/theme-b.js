@@ -168,7 +168,7 @@
     if (RM() || !player) return;
     if (location.search.indexOf('bassdebug') > -1) window.__bassDebug = window.__bassDebug || [];
     if (!graph()) return;
-    try { if (actx.state === 'suspended') actx.resume(); } catch (err) {}
+    try { if (actx.state === 'suspended') actx.resume(); } catch (err) { /* autoplay policy may block resume; the page just stays still */ }
     if (!bassRaf) bassRaf = requestAnimationFrame(tick);
   };
 

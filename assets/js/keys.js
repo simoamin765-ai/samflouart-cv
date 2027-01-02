@@ -93,7 +93,7 @@
   function initAudio() {
     if (ctx) return;
     ctx = new AC({ latencyHint: "interactive" });
-    if (navigator.audioSession) { try { navigator.audioSession.type = "playback"; } catch (e) {} }
+    if (navigator.audioSession) { try { navigator.audioSession.type = "playback"; } catch (e) { /* audioSession is optional; older browsers throw on assignment */ } }
 
     master = ctx.createGain();
     master.gain.value = 0.82;
@@ -179,7 +179,7 @@
     v.gain.gain.cancelScheduledValues(t);
     v.gain.gain.setValueAtTime(Math.max(v.gain.gain.value, 0.0001), t);
     v.gain.gain.exponentialRampToValueAtTime(0.0001, t + (tc || 0.34));
-    try { v.src.stop(t + (tc || 0.34) + 0.02); } catch (e) {}
+    try { v.src.stop(t + (tc || 0.34) + 0.02); } catch (e) { /* already stopped or never started: nothing to release */ }
   }
 
   function noteOff(idx) {
@@ -245,7 +245,7 @@
     if (!el) return;
     e.preventDefault();
     active[e.pointerId] = el;
-    try { el.setPointerCapture(e.pointerId); } catch (err) {}
+    try { el.setPointerCapture(e.pointerId); } catch (err) { /* pointer may already be gone; the pad still plays */ }
     press(el);
   });
   function endPointer(e) {

@@ -27,7 +27,8 @@ html:not(.dh-motion) .dh{height:100svh}
   height:100svh;
   overflow:hidden;
   isolation:isolate;
-  background:var(--dh-ground);
+  background:
+    radial-gradient(120% 95% at 50% 0%,#16202b 0%,#0d1218 40%,var(--dh-ground) 100%);
 }
 
 .dh-img{
@@ -48,12 +49,12 @@ html:not(.dh-motion) .dh{height:100svh}
   .dh-img{background-size:contain;background-position:center center}
 }
 
-.dh-wash{position:absolute;inset:0;mix-blend-mode:overlay;pointer-events:none;opacity:.3}
+.dh-wash{position:absolute;inset:0;z-index:2;mix-blend-mode:overlay;pointer-events:none;opacity:.3}
 .dh-wash-amber{background:var(--dh-amber);opacity:.3}
 .dh-wash-teal{background:var(--dh-teal);opacity:.26}
 
 .dh-veil{
-  position:absolute;inset:0;pointer-events:none;
+  position:absolute;inset:0;z-index:2;pointer-events:none;
   background:
     linear-gradient(to top,rgba(10,12,14,.88) 0%,rgba(10,12,14,.6) 15%,rgba(10,12,14,0) 46%),
     radial-gradient(ellipse at 50% 42%,rgba(10,12,14,0) 24%,rgba(10,12,14,.55) 66%,rgba(10,12,14,.93) 100%);
@@ -184,3 +185,28 @@ html:not(.dh-motion) .dh{height:100svh}
 html.no-motion .dh-img,html.no-motion .dh-title,html.no-motion .dh-half,
 html.no-motion .dh-panel,html.no-motion .dh-dot{transform:none}
 html.no-motion .dh-caption{opacity:1;transform:translateX(-50%)}
+
+/* =========================================================
+   Parallax stars — hero only. Revert: delete this block, the
+   .dh-stars div in index.html and assets/js/stars.js.
+   ========================================================= */
+.dh-stars{
+  position:absolute;inset:0;z-index:4;overflow:hidden;pointer-events:none;
+  opacity:.8;
+  -webkit-mask-image:radial-gradient(ellipse 92% 84% at 50% 44%,transparent 0 26%,#000 72%);
+  mask-image:radial-gradient(ellipse 92% 84% at 50% 44%,transparent 0 26%,#000 72%);
+}
+.dh-stars i{
+  position:absolute;top:0;left:0;display:block;background:transparent;
+  animation-name:dhStarDrift;animation-timing-function:linear;animation-iteration-count:infinite;
+  will-change:transform;
+}
+@keyframes dhStarDrift{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(0,-2000px,0)}
+}
+.dh-stars.is-paused i{animation-play-state:paused}
+html.no-motion .dh-stars i{animation:none}
+@media (prefers-reduced-motion:reduce){
+  .dh-stars i{animation:none!important}
+}

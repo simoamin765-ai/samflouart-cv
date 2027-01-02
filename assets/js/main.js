@@ -5,16 +5,14 @@
   const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
   const noMotion = root.classList.contains('no-motion');
   const M = window.Motion || null;
-  const A = window.anime || null;
   const conn = navigator.connection || {};
   const slowNet = !!(conn.saveData || conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g' || conn.effectiveType === '3g');
 
-  /* ---------------- ambient loops (his artwork, rendered offline) --------------- */
-  const heroV = document.getElementById('heroVideo');
+  /* ---------------- ambient loop (his artwork, rendered offline) --------------- */
   const contactV = document.getElementById('contactVideo');
 
-  function stillify(video, host, cls) {
-    if (!video || !host) return;
+  function stillify(video, cls) {
+    if (!video) return;
     const img = document.createElement('img');
     img.src = video.getAttribute('poster');
     img.alt = '';
@@ -22,19 +20,8 @@
     img.setAttribute('aria-hidden', 'true');
     video.replaceWith(img);
   }
-  const tallMQ = window.matchMedia('(max-width: 760px)');
-  const pick = (v, kind) => (tallMQ.matches ? v.dataset[kind + 'Tall'] : v.dataset[kind + 'Wide']) || v.dataset[kind + 'Wide'];
-  if (heroV) {
-    const poster = pick(heroV, 'poster');
-    if (poster) heroV.setAttribute('poster', poster);
-    if (noMotion || slowNet) stillify(heroV, heroV.parentElement, 'hero-video');
-    else {
-      const src = pick(heroV, 'src');
-      if (src) { heroV.src = src; const p = heroV.play(); if (p) p.catch(() => {}); }
-    }
-  }
   if (contactV) {
-    if (noMotion || slowNet) stillify(contactV, contactV.parentElement, 'contact-video');
+    if (noMotion || slowNet) stillify(contactV, 'contact-video');
     else {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
@@ -45,26 +32,6 @@
         });
       }, { rootMargin: '250px' });
       io.observe(contactV);
-    }
-  }
-
-  /* ---------------- the signature writes itself (Anime.js) --------------- */
-  const sigPaths = [...document.querySelectorAll('#sig path')];
-  if (A && typeof A.animate === 'function' && !noMotion && sigPaths.length) {
-    try {
-      const lens = sigPaths.map((p) => { try { return p.getTotalLength(); } catch (e) { return 0; } });
-      const total = lens.reduce((a, b) => a + (b || 1), 0) || 1;
-      let start = 0;
-      sigPaths.forEach((p, i) => {
-        const len = lens[i] || 1;
-        p.setAttribute('stroke-dasharray', len + ' ' + len);
-        p.style.strokeDashoffset = len;
-        const dur = Math.max(130, (len / total) * 1850);
-        A.animate(p, { strokeDashoffset: [len, 0], duration: dur, delay: start, ease: 'inOutSine' });
-        start += dur * 0.74;
-      });
-    } catch (err) {
-      sigPaths.forEach((p) => { p.removeAttribute('stroke-dasharray'); p.style.strokeDashoffset = '0'; });
     }
   }
 
@@ -79,16 +46,6 @@
       M.animate(el, { opacity: [0, 1], y: [22, 0] }, { duration: 0.85, delay: d * 0.09, ease: [0.22, 0.61, 0.36, 1] });
     }, { amount: 0.1 });
 
-    const glow = document.querySelector('.hero-glow');
-    const heroHost = document.querySelector('.hero');
-    if (glow && heroHost && typeof M.scroll === 'function') {
-      try {
-        M.scroll(
-          M.animate(glow, { y: [0, 140], opacity: [0.9, 0.2] }, { ease: 'linear' }),
-          { target: heroHost, offset: ['start start', 'end start'] }
-        );
-      } catch (err) { /* parallax is decoration */ }
-    }
     const stats = document.querySelectorAll('.stat b[data-count]');
     if (stats.length) {
       M.inView('.stats', () => {
